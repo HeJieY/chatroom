@@ -1,3 +1,4 @@
+#pragma once
 /**
  * @file logger.hpp
  * @author HeJieY (2145381080@qq.com)
